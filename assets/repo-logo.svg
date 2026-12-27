@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="COVID-19 logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A0A18"/><stop offset="1" stop-color="#831843"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F43F5E"/><stop offset="1" stop-color="#FB7185"/></linearGradient>
+    <radialGradient id="g1" cx="0.86" cy="0.05" r="0.75"><stop offset="0" stop-color="#F43F5E" stop-opacity="0.42"/><stop offset="1" stop-color="#F43F5E" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="0.04" cy="1.05" r="0.65"><stop offset="0" stop-color="#FB7185" stop-opacity="0.30"/><stop offset="1" stop-color="#FB7185" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#FFFFFF" fill-opacity="0.07"/></pattern>
+    <clipPath id="round"><rect width="1280" height="320" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <rect width="1280" height="320" fill="url(#dots)"/>
+    <rect width="1280" height="320" fill="url(#g1)"/>
+    <rect width="1280" height="320" fill="url(#g2)"/>
+    <circle cx="1140" cy="30" r="150" fill="none" stroke="#FB7185" stroke-opacity="0.22" stroke-width="2"/>
+    <circle cx="1140" cy="30" r="220" fill="none" stroke="#F43F5E" stroke-opacity="0.12" stroke-width="2"/>
+    <circle cx="40" cy="320" r="120" fill="none" stroke="#FB7185" stroke-opacity="0.12" stroke-width="2"/>
+    <rect x="0" y="315" width="1280" height="5" fill="url(#acc)" opacity="0.9"/>
+  </g>
+  <circle cx="150" cy="160" r="104" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2"/>
+  <circle cx="150" cy="160" r="86" fill="url(#acc)"/>
+  <circle cx="150" cy="160" r="86" fill="none" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="2"/>
+  <circle cx="150" cy="160" r="78" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+  <g transform="translate(98,108) scale(1.04)" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 12V40"/><path d="M46 32C34 36 24 50 24 66C24 78 34 86 44 80C50 76 50 66 46 60Z"/><path d="M54 32C66 36 76 50 76 66C76 78 66 86 56 80C50 76 50 66 54 60Z"/></g>
+  <text x="1244" y="52" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" fill="#FFFFFF" fill-opacity="0.42">github.com/leemgs/COVID-19</text>
+  <text x="272" y="122" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="60" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">COVID-19</text>
+  <text x="272" y="188" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#E5E7EB" fill-opacity="0.92">흉부 X-Ray로 코로나19를 탐지하는 AI 엔진</text>
+  <rect x="272.0" y="252" width="107.0" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="285.0" y="273" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#CBD5E1">chest-xray</text><rect x="387.0" y="252" width="83.6" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="400.0" y="273" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#CBD5E1">covid-19</text><rect x="478.6" y="252" width="124.1" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="491.6" y="273" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#CBD5E1">deep-learning</text>
+</svg>
