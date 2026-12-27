@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/repo-logo.svg" alt="COVID-19 logo" width="100%">
+</p>
+
 # COVID-19 Detection from Chest X-Rays (PA)
 
 > #### The Model File Uploaded in the Repository is a preliminary model and is under investigational and research use. Further the model is incrementally trained everyday with the new data images that are being uploaded by the sources.
