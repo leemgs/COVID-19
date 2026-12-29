@@ -54,6 +54,12 @@ prints the predicted class and its confidence:
 | 1 | Healthy |
 | 2 | COVID-19 suspect |
 
-There are no automated tests in this repository.
+CLI help and input-path validation can be tested without TensorFlow, the model weights, or any image files:
+
+```bash
+python -m unittest discover -s tests
+```
+
+The tests cover argument handling only, not model inference or performance.
 
 > This is a research prototype, not a medical device; it must not be used for diagnosis.
